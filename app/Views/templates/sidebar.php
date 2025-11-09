@@ -26,9 +26,9 @@ switch ($context) {
 
         Tip 2: you can also add an image using data-image tag
     -->
-   <div class="logo">
+   <div class="logo align-items-center">
       <a class="simple-text logo-normal">
-         <b>Operator<br>Petugas Absensi</b>
+         <b>Admin<br>Absensi Penjadwalan</b>
       </a>
    </div>
    <div class="sidebar-wrapper">
@@ -66,7 +66,7 @@ switch ($context) {
          <li class="nav-item <?= $context == 'kelas' ? 'active' : ''; ?>">
             <a class="nav-link" href="<?= base_url('admin/kelas'); ?>">
                <i class="material-icons">school</i>
-               <p>Data Kelas & Jurusan</p>
+               <p>Data Kelas & Mapel</p>
             </a>
          </li>
          <li class="nav-item <?= $context == 'qr' ? 'active' : ''; ?>">
